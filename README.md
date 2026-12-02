@@ -14,39 +14,37 @@
 
 ---
 
-### ⭐ Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**ft_transcendence**](https://github.com/zarasero/ft_transcendence) | Full-stack web app: real-time multiplayer Pong with user accounts | TypeScript · Docker |
-| [**site_avocat**](https://github.com/zarasero/site_avocat) | Website for a law firm in Nice, built and deployed for a real client · [🔗 live](https://gossa-avocat.vercel.app) | TypeScript · Vercel |
-| [**Gomoku_game**](https://github.com/zarasero/Gomoku_game) | Gomoku with an AI opponent based on game-tree search | C++ |
-| [**ft_IRC**](https://github.com/zarasero/ft_IRC) | IRC server handling multiple clients with non-blocking sockets | C++ |
-| [**dslr**](https://github.com/zarasero/dslr) | Data analysis and logistic regression classifier built from scratch | JavaScript |
-| [**cub3D**](https://github.com/zarasero/cub3D) | 3D raycasting engine inspired by Wolfenstein 3D | C |
-
 ### 🤖 AI & Data
 | Project | Description | Stack |
 |---|---|---|
-| [**LLMMCP**](https://github.com/zarasero/LLMMCP) | Experiments connecting an LLM to tools via the Model Context Protocol | JavaScript |
+| [**Gomoku_game**](https://github.com/zarasero/Gomoku_game) | Gomoku with an AI opponent based on game-tree search | C++ |
+| [**dslr**](https://github.com/zarasero/dslr) | Data analysis, visualization and a logistic regression classifier built from scratch | Python |
 | [**ft_linear_regression**](https://github.com/zarasero/ft_linear_regression) | Linear regression with gradient descent, no ML libraries | Python |
 | [**Python-for-Data-Science**](https://github.com/zarasero/Python-for-Data-Science) | Python data science exercises: NumPy, pandas, visualization | Python |
+| [**LLMMCP**](https://github.com/zarasero/LLMMCP) | Experiments connecting an LLM to tools via the Model Context Protocol | JavaScript |
 
-### 🌐 Web & Games
+### 🎮 Web & Games
 | Project | Description | Stack |
 |---|---|---|
-| [**Connect-Four**](https://github.com/zarasero/Connect-Four) | Connect Four game | TypeScript |
+| [**ft_transcendence**](https://github.com/zarasero/ft_transcendence) | Full-stack web app: real-time multiplayer Pong with user accounts | TypeScript · Docker |
+| [**cub3D**](https://github.com/zarasero/cub3D) | 3D raycasting engine inspired by Wolfenstein 3D | C |
 | [**so_long**](https://github.com/zarasero/solong) | 2D tile-based game with MiniLibX | C |
+| [**Connect-Four**](https://github.com/zarasero/Connect-Four) | Connect Four game | TypeScript |
+| [**Philosophers**](https://github.com/zarasero/Philosophers) | Dining philosophers simulation: threads, mutexes, concurrency | C |
 
 ### ⚙️ Systems & DevOps
 | Project | Description | Stack |
 |---|---|---|
+| [**ft_IRC**](https://github.com/zarasero/ft_IRC) | IRC server handling multiple clients with non-blocking sockets | C++ |
 | [**minishell**](https://github.com/zarasero/minishell) | Bash-like shell: parsing, pipes, redirections, signals | C |
-| [**Philosophers**](https://github.com/zarasero/Philosophers) | Dining philosophers problem: threads, mutexes, concurrency | C |
-| [**push_swap**](https://github.com/zarasero/push_swap) | Sorting with two stacks and a minimal number of operations | C |
 | [**Inception**](https://github.com/zarasero/Inception) | Multi-container infrastructure (NGINX, WordPress, MariaDB) with Docker Compose | Docker · Shell |
+
+### 📦 Other
+| Project | Description | Stack |
+|---|---|---|
+| [**site_avocat**](https://github.com/zarasero/site_avocat) | Website for a law firm in Nice, built and deployed for a real client · [🔗 live](https://gossa-avocat.vercel.app) | TypeScript · Vercel |
+| [**push_swap**](https://github.com/zarasero/push_swap) | Sorting with two stacks and a minimal number of operations | C |
 | [**Born2beroot**](https://github.com/zarasero/Born2beroot) | Secured Linux server setup in a virtual machine | Linux |
-| [**Cpp_C_plus**](https://github.com/zarasero/Cpp_C_plus) | C++ modules: OOP, templates, STL | C++ |
 
 ---
 
