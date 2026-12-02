@@ -43,6 +43,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | [**site_avocat**](https://github.com/zarasero/site_avocat) | Website for a law firm in Nice, built and deployed for a real client · [🔗 live](https://gossa-avocat.vercel.app) | TypeScript · Vercel |
+| [**Cpp_C_plus**](https://github.com/zarasero/Cpp_C_plus) | C++ modules: OOP, inheritance, templates, STL containers | C++ |
 | [**push_swap**](https://github.com/zarasero/push_swap) | Sorting with two stacks and a minimal number of operations | C |
 | [**Born2beroot**](https://github.com/zarasero/Born2beroot) | Secured Linux server setup in a virtual machine | Linux |
 
