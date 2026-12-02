@@ -48,7 +48,3 @@
 | [**Born2beroot**](https://github.com/zarasero/Born2beroot) | Secured Linux server setup in a virtual machine | Linux |
 
 ---
-
-### 📫 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-PROFILE)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR@EMAIL.com)
